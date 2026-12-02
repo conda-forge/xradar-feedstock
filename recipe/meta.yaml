@@ -1,6 +1,6 @@
 {% set name = "xradar" %}
-{% set version = "0.13.0" %}
-{% set python_min = "3.12" %}
+{% set version = "0.14.0" %}
+{% set python_min = "3.13" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xradar-{{ version }}.tar.gz
-  sha256: 3bb0f4b433702b0abf55f81aeb125bffc6769062794c0896850e9ddf59800b1e
+  sha256: cfc0611a86877484af6cf73aa66a16ebbcf6e9db0d137340ea07bf26380d4393
 
 build:
   noarch: python
